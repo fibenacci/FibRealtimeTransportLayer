@@ -1,0 +1,33 @@
+export const defaultClientOptions = {
+    clientId: 'default',
+    transport: 'sse',
+    autoConnect: true,
+    dispatchDomEvents: true,
+    eventPrefix: 'fib-realtime',
+    sse: {
+        url: '',
+        withCredentials: false,
+        eventNames: [],
+    },
+    centrifugo: {
+        url: '',
+        token: '',
+        tokenEndpoint: '',
+        tokenRequestOptions: {},
+        channels: [],
+        config: {},
+        subscriptionConfig: {},
+    },
+    webhookPolling: {
+        url: '',
+        method: 'GET',
+        headers: {},
+        body: null,
+        withCredentials: true,
+        cursor: null,
+        cursorParam: 'cursor',
+        intervalMs: 3000,
+        maxBackoffMs: 60000,
+        requestTimeoutMs: 5000,
+    },
+};

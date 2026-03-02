@@ -1,0 +1,9 @@
+{% set fibRealtimeTransportLayerOptions = fibRealtimeTransportLayerOptions|default({})|json_encode %}
+
+<script>
+    window.fibRealtimeTransportLayerDefaults = window.fibRealtimeTransportLayerDefaults || {};
+    Object.assign(
+        window.fibRealtimeTransportLayerDefaults,
+        JSON.parse('{{ fibRealtimeTransportLayerOptions|escape('js') }}')
+    );
+</script>

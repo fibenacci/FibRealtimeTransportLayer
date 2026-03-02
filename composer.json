@@ -1,0 +1,23 @@
+{
+  "name": "fib/realtime-transport-layer",
+  "description": "Generic client-side realtime layer for Shopware storefront (Centrifugo, SSE, webhook polling).",
+  "type": "shopware-platform-plugin",
+  "license": "proprietary",
+  "version": "1.0.0",
+  "require": {
+    "shopware/core": "*",
+    "shopware/storefront": "*"
+  },
+  "extra": {
+    "shopware-plugin-class": "Fib\\RealtimeTransportLayer\\FibRealtimeTransportLayer",
+    "label": {
+      "de-DE": "Fib Realtime Transport Layer",
+      "en-GB": "Fib Realtime Transport Layer"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Fib\\RealtimeTransportLayer\\": "src/"
+    }
+  }
+}

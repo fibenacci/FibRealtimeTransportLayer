@@ -1,3 +1,5 @@
+Achtung!!! AI Oneshot Prototype. Work in Progress
+
 # FibRealtimeTransportLayer
 
 Generischer, clientseitiger Realtime-Layer fuer Shopware Storefront.
